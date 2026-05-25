@@ -1,0 +1,3 @@
+- [ ] Projeto TechStock: sistema web para assistência técnica
+- [ ] Estrutura inicial de pastas criada para backend (Node.js/Express) e frontend (React)
+- [ ] Próximos passos: instalar dependências, configurar banco de dados, implementar autenticação JWT, criar telas e funcionalidades conforme requisitos
